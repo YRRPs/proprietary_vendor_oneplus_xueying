@@ -1495,6 +1495,7 @@ PRODUCT_PACKAGES += \
     libOPAlgoCamHybridRaw \
     libOPAlgoCamSinglePortrait \
     libOplusPDCore \
+    libOplusSecurity \
     libOpo_awb \
     libPerfectColor \
     libPerfectlyClearCruxOpt \
@@ -1636,6 +1637,7 @@ PRODUCT_PACKAGES += \
     libtriplecam_image_optical_zoom \
     libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
+    libui_oplus \
     libwatermark_photo \
     libwrapper_te \
     libyuv2 \

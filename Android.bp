@@ -7464,7 +7464,7 @@ cc_prebuilt_library_shared {
                 "libhwconfigurationutil",
                 "libOpenCL",
                 "libsync",
-                "libui",
+                "libui_oplus",
                 "liboutils",
                 "liblog",
                 "libc++",
@@ -7566,7 +7566,7 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "liblog",
                 "libutils",
-                "libui",
+                "libui_oplus",
                 "libjson",
                 "android.hardware.graphics.common@1.0",
                 "android.hardware.graphics.common@1.1",
@@ -8089,7 +8089,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libui",
+                "libui_oplus",
                 "libutils",
                 "libGLESv3",
                 "libEGL",
@@ -8310,7 +8310,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libsharebuffer",
-                "libui",
+                "libui_oplus",
                 "libutils",
                 "libnativewindow",
                 "libc++_shared",
@@ -8626,6 +8626,30 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libc++_shared",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libOplusSecurity",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libOplusSecurity.so",
+            ],
+            shared_libs: [
                 "liblog",
                 "libc",
                 "libm",
@@ -12049,7 +12073,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libdmabufheap",
                 "libnativewindow",
-                "libui",
+                "libui_oplus",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -12332,6 +12356,48 @@ cc_prebuilt_library_shared {
                 "libmpbase",
                 "libOpenCL",
                 "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libui_oplus",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libui_oplus.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.allocator@2.0",
+                "android.hardware.graphics.allocator@3.0",
+                "android.hardware.graphics.allocator@4.0",
+                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.common-V7-ndk",
+                "android.hardware.graphics.common@1.2",
+                "android.hardware.graphics.mapper@2.0",
+                "android.hardware.graphics.mapper@2.1",
+                "android.hardware.graphics.mapper@3.0",
+                "android.hardware.graphics.mapper@4.0",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libgralloctypes",
+                "libhidlbase",
+                "libsync",
+                "libutils",
+                "liblog",
+                "libc++",
                 "libc",
                 "libm",
                 "libdl",
